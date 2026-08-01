@@ -11,14 +11,14 @@
     "ActivatedAt": 0,
     "Devices": "null",
     "MaxDevices": 1000,
-    "ShowAgain": "7d",
+    "ShowAgain": "99999d",
     "Type": "Duration",
     "Value": "99999999d"
   },
-  "Gaming Mitul Yt": {
+  "Papa": {
     "ActivatedAt": 1785591084166,
     "Devices": {
-      "039662274f424f3a": true,
+      "cb47c12c3ba20293": true,
       "03ef559ed5b5d341": true,
       "05f18bfe143f288f": true,
       "07d9fc62f3405376": true,
@@ -47,9 +47,9 @@
       "f9c59e833be70cae": true
     },
     "MaxDevices": 1000,
-    "ShowAgain": "7d",
+    "ShowAgain": "9999999d",
     "Type": "Duration",
-    "Value": "7d"
+    "Value": "9999999d"
   },
   "HMXHVSH": {
     "ActivatedAt": 1785581791442,
